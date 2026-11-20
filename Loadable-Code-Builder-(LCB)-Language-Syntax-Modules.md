@@ -1,4 +1,4 @@
-# **Understanding LCB syntax modules,&#x20;**`lc-compile`**, and Gentle**
+# ****Understanding LCB syntax modules,&#x20;**`lc-compile`**, and Gentle**
 
 There are three closely related technologies to understand here:
 
