@@ -623,4 +623,4 @@ The `input` and `output` mechanisms let a syntax definition participate in assig
 
 The transform multiplication operator demonstrates that the syntax system has more than simple keyword matching.
 
-These features are visible throughout your uploaded module, particularly in its Rectangle, Transform, Gradient and Canvas sections.&#x20;
+These features are visible throughout the canvas.lcb module, particularly in its Rectangle, Transform, Gradient and Canvas sections.&#x20;
