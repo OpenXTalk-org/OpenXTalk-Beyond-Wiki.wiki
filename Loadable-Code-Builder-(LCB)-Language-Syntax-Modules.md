@@ -2,7 +2,7 @@
 
 There are three closely related technologies to understand here:
 
-1. ***Loadable Code Builder (LCB) or Extension Builder / xBuilder *** — the language, including its extensible syntax system.
+1. **Loadable Code Builder (LCB) or Extension Builder / xBuilder ** — the language, including its extensible syntax system.
 2. `lc-compile` — the compiler that parses LCB source, resolves definitions and generates LiveCode Builder bytecode.
 3. **Gentle** — a domain-specific language used to implement substantial parts of the compiler's parsing machinery, generating Flex and Bison source code.
 
