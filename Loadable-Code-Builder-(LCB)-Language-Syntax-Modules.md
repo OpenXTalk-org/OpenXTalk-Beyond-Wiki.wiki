@@ -12,7 +12,7 @@ That is particularly interesting from the perspective of implementing an xTalk l
 
 ## **1. What exactly is a syntax module?**
 
-Your uploaded `canvas.lcb` file is an excellent example.
+The module source `canvas.lcb` is an excellent example.
 
 Its module declaration is:
 
